@@ -1,0 +1,6 @@
+title: Jędrzej Chrzanowski
+description: Physician and researcher connecting clinical questions with biomedical data.
+url: https://jjchrzanowski.github.io
+baseurl: ""
+markdown: kramdown
+exclude: [README.md, REVIEW.md]
